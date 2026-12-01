@@ -1,0 +1,16 @@
+{
+  "tickets": [
+    {
+      "text": "My Chromebook will not connect to Wi-Fi, even after restarting it."
+    },
+    {
+      "text": "My child needs some help, but I am not sure where to start."
+    },
+    {
+      "text": "The school bus is late and my child missed school this morning."
+    },
+    {
+      "text": "I forgot my password and cannot log in to the student portal."
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "categories": [
+    {
+      "id": "academics",
+      "label": "Academic support",
+      "team": "Learning Support",
+      "prompt": "Is this about homework, a class, an exam, or finding a tutor?",
+      "guide_title": "Academic support guide",
+      "guide": "Learning Support helps with coursework, tutoring, assignments, and exams.",
+      "terms": {
+        "homework": 1,
+        "assignment": 1,
+        "tutor": 1,
+        "tutoring": 1,
+        "exam": 1,
+        "math": 1,
+        "reading": 1,
+        "coursework": 1,
+        "struggling in class": 2,
+        "help with homework": 2
+      }
+    },
+    {
+      "id": "attendance",
+      "label": "Attendance",
+      "team": "Attendance Office",
+      "prompt": "Is this about an absence, being late, or an attendance record?",
+      "guide_title": "Attendance guide",
+      "guide": "The Attendance Office handles absences, late arrivals, and attendance records.",
+      "terms": {
+        "absent": 1,
+        "absence": 1,
+        "attendance": 1,
+        "late to school": 2,
+        "missed school": 2,
+        "excuse note": 2,
+        "attendance record": 2
+      }
+    },
+    {
+      "id": "wellbeing",
+      "label": "Wellbeing",
+      "team": "Student Wellbeing Team",
+      "prompt": "Would you like to speak with a counselor, or is there a safety concern?",
+      "guide_title": "Wellbeing guide",
+      "guide": "The Student Wellbeing Team can connect students and families with a counselor.",
+      "terms": {
+        "counselor": 1,
+        "counseling": 1,
+        "bullying": 1,
+        "anxious": 1,
+        "anxiety": 1,
+        "stress": 1,
+        "mental health": 2,
+        "getting bullied": 2,
+        "feel unsafe": 2
+      }
+    },
+    {
+      "id": "technology",
+      "label": "Technology",
+      "team": "School IT Helpdesk",
+      "prompt": "Is this about a device, internet connection, account, or school portal?",
+      "guide_title": "Technology guide",
+      "guide": "The School IT Helpdesk supports school devices, accounts, Wi-Fi, and the student portal.",
+      "terms": {
+        "chromebook": 1,
+        "laptop": 1,
+        "password": 1,
+        "login": 1,
+        "wifi": 1,
+        "wi fi": 1,
+        "portal": 1,
+        "device": 1,
+        "forgot my password": 2,
+        "cannot log in": 2,
+        "can't log in": 2
+      }
+    },
+    {
+      "id": "transportation",
+      "label": "Transportation",
+      "team": "Transportation Office",
+      "prompt": "Is this about a bus route, pickup time, or a ride to school?",
+      "guide_title": "Transportation guide",
+      "guide": "The Transportation Office handles bus routes, pickup times, and school transportation.",
+      "terms": {
+        "bus": 1,
+        "bus route": 2,
+        "school bus": 2,
+        "pickup": 1,
+        "transportation": 1,
+        "bus stop": 2
+      }
+    }
+  ]
+}

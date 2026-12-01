@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f7f9">
+  <title>School Support Router</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="/">School support <span>ROUTER</span></a>
+    <span class="local-label"><i></i> Local prototype</span>
+  </header>
+
+  <main>
+    <section class="intro">
+      <p class="eyebrow">HELPDESK INTAKE</p>
+      <h1>Get the right help,<br>without the runaround.</h1>
+      <p class="subhead">Describe what’s going on. We’ll find the right team—or ask a quick question if we’re not sure.</p>
+    </section>
+
+    <section class="workspace">
+      <div class="form-panel panel">
+        <div class="panel-heading">
+          <div>
+            <p class="eyebrow">NEW REQUEST</p>
+            <h2>What can we help with?</h2>
+          </div>
+          <span class="step">01 / INTAKE</span>
+        </div>
+        <label for="request">A few details help us route this correctly</label>
+        <textarea id="request" maxlength="2000" placeholder="For example: I can’t log into the student portal because I forgot my password."></textarea>
+        <div class="form-meta">
+          <span>Keep personal or medical details to a minimum.</span>
+          <span id="char-count">0 / 2000</span>
+        </div>
+        <button id="classify" class="button primary">Find the right team <span aria-hidden="true">→</span></button>
+        <p id="error" class="error" role="alert"></p>
+      </div>
+
+      <aside class="sample-panel panel">
+        <p class="eyebrow">TRY A SAMPLE</p>
+        <h2>See how it works</h2>
+        <p class="muted">Pick a sample request to fill the form.</p>
+        <div id="samples" class="sample-list"></div>
+        <div class="privacy-note">
+          <span aria-hidden="true">↳</span>
+          <p>Requests stay in this demo session and clear when the server restarts.</p>
+        </div>
+      </aside>
+    </section>
+
+    <section id="result-panel" class="result-panel panel" hidden aria-live="polite">
+      <div class="panel-heading">
+        <div>
+          <p class="eyebrow">ROUTING RESULT</p>
+          <h2 id="result-title"></h2>
+        </div>
+        <span id="result-status" class="status"></span>
+      </div>
+      <p id="result-copy" class="result-copy"></p>
+      <div id="route-card" class="route-card"></div>
+      <div id="follow-up" class="follow-up" hidden>
+        <label for="clarification">One quick question</label>
+        <p id="prompt"></p>
+        <div class="answer-row">
+          <input id="clarification" type="text" maxlength="500" placeholder="Add a little more detail">
+          <button id="add-answer" class="button secondary">Check again</button>
+        </div>
+      </div>
+      <div class="reference" id="reference" hidden></div>
+      <details class="override">
+        <summary>Route this request to a different team</summary>
+        <div class="answer-row">
+          <select id="override-category" aria-label="Choose a team"></select>
+          <button id="apply-override" class="button secondary">Apply override</button>
+        </div>
+      </details>
+    </section>
+  </main>
+
+  <footer>
+    <span>School Support Router <span class="muted">· Prototype</span></span>
+    <span>Uncertain requests are held for clarification.</span>
+  </footer>
+  <script src="/app.js"></script>
+</body>
+</html>
